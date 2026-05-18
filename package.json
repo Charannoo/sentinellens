@@ -1,0 +1,11 @@
+{
+  "name": "sentinellens",
+  "version": "1.0.0",
+  "description": "SentinelLens — Enterprise AI Usage Intelligence & Data Leak Prevention",
+  "scripts": {
+    "install:all": "cd backend && npm install && cd ../frontend && npm install",
+    "start:backend": "cd backend && node server.js",
+    "start:frontend": "cd frontend && npm run dev",
+    "dev": "start cmd /k \"cd backend && npm install && node server.js\" && start cmd /k \"cd frontend && npm install && npm run dev\""
+  }
+}
